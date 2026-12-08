@@ -19,7 +19,7 @@ LICENSE
 
 s.author       = { "Cartrawler" => "" }
 s.platform     = :ios
-s.platform     = :ios, "13.0"
+s.platform     = :ios, "15.0"
 s.source       = { :git => "https://github.com/cartrawler/cartrawler-ios-test-sdk.git", :tag => "#{s.version}" }
 
 s.ios.vendored_frameworks = 'CarTrawlerSDK.xcframework'
