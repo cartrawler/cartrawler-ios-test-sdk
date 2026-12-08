@@ -42,6 +42,8 @@ typedef NS_ENUM(NSUInteger, CTSettingsIconType) {
 @property (nonatomic, strong) NSString *languageCode;
 @property (nonatomic, strong) NSDate *pickupDate;
 @property (nonatomic, strong) NSDate *dropOffDate;
+/// Time zone `pickupDate` and `dropOffDate` were created in (e.g. the arrival airport's). When set, the SDK keeps their local time instead of showing them in the device time zone, while the date getters retain the original instants. Native search converts dates to device-local time at the SDK boundary; times in a device daylight-saving gap cannot be represented exactly.
+@property (nonatomic, strong, nullable) NSTimeZone *timeZone;
 @property (nonatomic, strong) NSString *pickupLocation;
 @property (nonatomic, strong) NSString *dropOffLocation;
 @property (nonatomic, strong) NSString *flightNumber;
