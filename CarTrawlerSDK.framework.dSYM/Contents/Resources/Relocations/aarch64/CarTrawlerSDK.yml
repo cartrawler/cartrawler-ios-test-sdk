@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ec2-user/Library/Developer/Xcode/DerivedData/GenericiOS-bqlcfkihlncoxecgyapanfclemhe/Build/Intermediates.noindex/ArchiveIntermediates/CarTrawlerSDK/InstallationBuildProductsLocation/Library/Frameworks/CarTrawlerSDK.framework/CarTrawlerSDK'
+binary-path:     '/Users/ec2-user/Library/Developer/Xcode/DerivedData/GenericiOS-ftgycjerjpuidwexzkppmaemljli/Build/Intermediates.noindex/ArchiveIntermediates/CarTrawlerSDK/InstallationBuildProductsLocation/Library/Frameworks/CarTrawlerSDK.framework/CarTrawlerSDK'
 relocations:
   - { offset: 0x6F3DA, size: 0x8, addend: 0x0, symName: _CarTrawlerSDKVersionString, symObjAddr: 0x0, symBinAddr: 0x20D3E0, symSize: 0x0 }
   - { offset: 0x6F40F, size: 0x8, addend: 0x0, symName: _CarTrawlerSDKVersionNumber, symObjAddr: 0x38, symBinAddr: 0x20D418, symSize: 0x0 }
@@ -12711,8 +12711,8 @@ relocations:
   - { offset: 0x307E3A, size: 0x8, addend: 0x0, symName: '-[CTStyle .cxx_destruct]', symObjAddr: 0x1030, symBinAddr: 0x1798C8, symSize: 0x174 }
   - { offset: 0x3080CD, size: 0x8, addend: 0x0, symName: '+[CarTrawlerSDK sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x179A3C, symSize: 0x74 }
   - { offset: 0x3080E0, size: 0x8, addend: 0x0, symName: '+[CarTrawlerSDK sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x179A3C, symSize: 0x74 }
-  - { offset: 0x30810A, size: 0x8, addend: 0x0, symName: _sharedInstance.once, symObjAddr: 0x42920, symBinAddr: 0x34F5F8, symSize: 0x0 }
-  - { offset: 0x308120, size: 0x8, addend: 0x0, symName: _sharedInstance._sharedInstance, symObjAddr: 0x42928, symBinAddr: 0x34F600, symSize: 0x0 }
+  - { offset: 0x30810A, size: 0x8, addend: 0x0, symName: _sharedInstance.once, symObjAddr: 0x42918, symBinAddr: 0x34F5F8, symSize: 0x0 }
+  - { offset: 0x308120, size: 0x8, addend: 0x0, symName: _sharedInstance._sharedInstance, symObjAddr: 0x42920, symBinAddr: 0x34F600, symSize: 0x0 }
   - { offset: 0x3092D5, size: 0x8, addend: 0x0, symName: '___31+[CarTrawlerSDK sharedInstance]_block_invoke', symObjAddr: 0x74, symBinAddr: 0x179AB0, symSize: 0x2C }
   - { offset: 0x309314, size: 0x8, addend: 0x0, symName: '-[CarTrawlerSDK initPrivate]', symObjAddr: 0xA0, symBinAddr: 0x179ADC, symSize: 0x6C }
   - { offset: 0x30934B, size: 0x8, addend: 0x0, symName: '-[CarTrawlerSDK init]', symObjAddr: 0x10C, symBinAddr: 0x179B48, symSize: 0x2C }
